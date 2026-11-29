@@ -109,7 +109,7 @@
             "open_issues": 37,
             "owner": "zai-org",
             "repo": "ChatGLM3",
-            "stars": 13628,
+            "stars": 13627,
             "topics": []
           },
           "first_seen": "2026-08-28T19:01:34.032Z"
@@ -159,10 +159,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-03-05T13:55:17Z",
-            "open_issues": 41,
+            "open_issues": 42,
             "owner": "QwenLM",
             "repo": "Qwen",
-            "stars": 22088,
+            "stars": 22090,
             "topics": [
               "chinese",
               "flash-attention",
@@ -219,10 +219,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2025-11-11T06:44:56Z",
-            "open_issues": 176,
+            "open_issues": 175,
             "owner": "deepseek-ai",
             "repo": "DeepSeek-Coder",
-            "stars": 24408,
+            "stars": 24414,
             "topics": []
           },
           "first_seen": "2026-08-28T19:01:34.032Z"
@@ -268,7 +268,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-07-13T03:53:45Z",
-            "open_issues": 25,
+            "open_issues": 26,
             "owner": "FlagAI-Open",
             "repo": "FlagAI",
             "stars": 3863,
@@ -292,7 +292,7 @@
             "open_issues": 0,
             "owner": "zjunlp",
             "repo": "KnowLM",
-            "stars": 1384,
+            "stars": 1383,
             "topics": [
               "bilingual",
               "chinese",
@@ -695,7 +695,7 @@
             "open_issues": 28,
             "owner": "SCIR-HI",
             "repo": "Huatuo-Llama-Med-Chinese",
-            "stars": 4998,
+            "stars": 4997,
             "topics": [
               "aidoctor",
               "bloom",
@@ -934,7 +934,7 @@
             "open_issues": 3,
             "owner": "FreedomIntelligence",
             "repo": "HuatuoGPT",
-            "stars": 1335,
+            "stars": 1334,
             "topics": []
           },
           "first_seen": "2026-08-28T19:01:34.032Z"
@@ -952,7 +952,7 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-08-10T06:56:25Z",
-            "open_issues": 88,
+            "open_issues": 87,
             "owner": "OptimalScale",
             "repo": "LMFlow",
             "stars": 8481,
@@ -1137,7 +1137,7 @@
             "open_issues": 8,
             "owner": "CMKRG",
             "repo": "QiZhenGPT",
-            "stars": 784,
+            "stars": 783,
             "topics": [
               "alpaca",
               "chatgpt",
@@ -1167,7 +1167,7 @@
             "open_issues": 8,
             "owner": "CMKRG",
             "repo": "QiZhenGPT",
-            "stars": 784,
+            "stars": 783,
             "topics": [
               "alpaca",
               "chatgpt",
@@ -1260,7 +1260,7 @@
             "open_issues": 211,
             "owner": "yangjianxin1",
             "repo": "Firefly",
-            "stars": 6640,
+            "stars": 6639,
             "topics": [
               "alpaca",
               "aquila",
@@ -1357,7 +1357,7 @@
             "open_issues": 13,
             "owner": "Xunzi-LLM-of-Chinese-classics",
             "repo": "XunziALLM",
-            "stars": 448,
+            "stars": 447,
             "topics": []
           },
           "first_seen": "2026-08-28T19:01:34.032Z"
@@ -1627,7 +1627,7 @@
             "open_issues": 6,
             "owner": "X-D-Lab",
             "repo": "Sunsimiao",
-            "stars": 470,
+            "stars": 469,
             "topics": [
               "baichuan",
               "baichuan-7b",
@@ -1882,7 +1882,7 @@
             "open_issues": 66,
             "owner": "OpenBMB",
             "repo": "MiniCPM-V",
-            "stars": 27208,
+            "stars": 27211,
             "topics": [
               "minicpm",
               "minicpm-o",
@@ -1914,7 +1914,7 @@
             "open_issues": 537,
             "owner": "meta-llama",
             "repo": "llama",
-            "stars": 59652,
+            "stars": 59651,
             "topics": []
           },
           "first_seen": "2026-08-28T19:01:34.032Z"
@@ -1945,7 +1945,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T15:51:02.032Z",
+    "last_updated": "2026-11-29T15:53:13.964Z",
     "original_repository_info": {
       "archived": false,
       "description": "中国大模型",
